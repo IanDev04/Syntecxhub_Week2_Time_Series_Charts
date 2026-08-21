@@ -1,0 +1,25 @@
+
+SALES ANALYSIS SUMMARY
+======================
+Data loaded: 48 records
+Time period: Jan 2025 - Dec 2025
+
+REVENUE
+-------
+Total: R635,300
+Monthly avg: R52,942
+Best month: 2025-12 (R71,400)
+Growth rate: 90.9%
+
+CATEGORIES
+----------
+Top: Electronics (R214,000)
+2nd: Furniture (R175,600)
+3rd: Clothing (R143,300)
+4th: Groceries (R102,400)
+
+TREND
+-----
+H1: R269,500
+H2: R365,800
+Growth: 35.7%
